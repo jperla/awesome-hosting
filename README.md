@@ -516,6 +516,7 @@ See [AI Coding Subscriptions](https://github.com/dalisoft/awesome-ai-coding?tab=
 | [Surplus Intelligence](https://surplusintelligence.ai)       | [Pricing](https://surplusintelligence.ai)       | -         | -    |
 | [TokenRouter](https://www.tokenrouter.com)                   | [Pricing](https://www.tokenrouter.com/models)   | -         | -    |
 | [MartLLM](https://martllm.com)                               | [Pricing](https://martllm.com/docs/pricing)     | -         | -    |
+| [TrustedRouter][trustedrouter-ref]                           | [Pricing][trustedrouter-pricing-ref]            | -         | -    |
 | [UsePod.ai](https://usepod.ai)                               | [Pricing](https://usepod.ai)                    | -         | -    |
 | [Vectoree](https://vectoree.ai)                              | [Pricing](https://vectoree.ai/#pricing)         | $5 credit | -    |
 | [Venice](https://venice.ai)                                  | [Pricing](https://venice.ai)                    | -         | -    |
@@ -651,6 +652,8 @@ MIT
 [requesty-ai-ref]: https://app.requesty.ai/join?ref=02b543cf
 [runpod-ref]: https://runpod.io?ref=r5akk8kx
 [ruvds-ref]: https://ruvds.com/pr3299
+[trustedrouter-pricing-ref]: https://trustedrouter.com/pricing?utm_source=awesome-hosting
+[trustedrouter-ref]: https://trustedrouter.com?utm_source=awesome-hosting
 [u1-host-ref]: https://u1host.com/?from=30122
 [upcloud-ref]: https://upcloud.com/signup/?promo=D5VUZ2
 [vastai-ref]: https://cloud.vast.ai/?ref_id=187311
